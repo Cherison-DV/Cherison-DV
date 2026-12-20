@@ -1,16 +1,32 @@
-## Hi there 👋
+Hi, I'm Cherison 👋
 
-<!--
-**Cherison-DV/Cherison-DV** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ICT Professional | Aspiring AI Engineer | Technology Entrepreneur
 
-Here are some ideas to get you started:
+I have practical experience in computer operations, hardware troubleshooting, laptop and desktop maintenance, printer repairs and digital services.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am transitioning into software engineering and artificial intelligence, with a particular interest in AI agents, machine learning, intelligent automation and full-stack application development.
+
+My Technical Background
+
+- Computer hardware troubleshooting and maintenance
+- Printer and photocopier repairs
+- ICT support and digital services
+- Computer operations and technical assistance
+
+Projects and Initiatives
+
+- Cheri ResearchPilot: AI-powered academic research assistant (development initiative).
+- Loyd Better Harvest Agrotech: Agricultural technology and AI-powered farm monitoring concept.
+- Den-Kash Computers: ICT services and computer technical support.
+
+Current Learning Goals
+
+- Python programming (not yet started)
+- Software engineering fundamentals
+- Artificial intelligence and machine learning
+- AI agents and automation
+- Full-stack application development
+
+Career Objective
+
+To become a competent AI engineer capable of developing practical intelligent applications that solve problems in education, agriculture and business.
